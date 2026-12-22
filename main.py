@@ -1,13 +1,13 @@
-"""Text From Dad.
+"""Text From Dad — make.fun contest entry.
 
-A tiny finished program: it writes one short text message reply
-from a dad to his kid, the way a real dad with his phone in hand
-would actually send it.
+A tiny finished program: it writes one short text-message reply
+from a dad to his kid, exactly the way a real dad with his phone
+in hand would actually send it.
 """
 
 import os
 
-# Dad's one and only reply: three huge life events, one tiny "ok".
+# Dad's one and only reply: three huge life events, one tiny "ok", three hours late.
 LINE = "Dad replied 'ok' three hours after my graduation, job offer, and safe landing."
 
 
